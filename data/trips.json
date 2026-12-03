@@ -1,0 +1,15 @@
+[
+  {
+    "id": "66ee0386-19af-4e89-ad66-2d5acf58fda7",
+    "name": "Delhi",
+    "destination": "Delhi",
+    "currency": "INR",
+    "members": [
+      "Lavanya",
+      "hamsini",
+      "sinchu"
+    ],
+    "expenses": [],
+    "createdAt": "2026-12-03T17:04:46.652Z"
+  }
+]

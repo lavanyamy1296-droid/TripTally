@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TripTally — Split trips, not friendships</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-icon">✦</span> TripTally</a><span class="tagline">Split trips, not friendships.</span><button id="themeBtn" class="icon-btn" aria-label="Toggle theme">☾</button></header>
+<main class="shell">
+  <section class="hero"><div><p class="eyebrow">GROUP TRAVEL, SIMPLIFIED</p><h1>Every trip. Every expense.<br><em>All settled.</em></h1><p class="sub">Track shared spending and see exactly who owes whom. No awkward calculations.</p></div><div class="hero-art"><span>✈</span><small>GOOD TIMES<br>NO MATHS</small></div></section>
+  <section class="layout">
+    <aside class="panel create-panel">
+      <div class="section-head"><div><p class="eyebrow">GET STARTED</p><h2>Create a trip</h2></div><span class="step">01</span></div>
+      <form id="tripForm">
+        <label>Trip name<input id="tripName" required placeholder="e.g. Goa getaway"></label>
+        <label>Destination<input id="destination" placeholder="e.g. Goa, India"></label>
+        <label>Currency<select id="currency"><option value="INR">INR — ₹</option><option value="USD">USD — $</option><option value="EUR">EUR — €</option><option value="GBP">GBP — £</option></select></label>
+        <label>People <span class="hint">Separate names with commas</span><textarea id="members" required rows="3" placeholder="Lavanya, Asha, Rahul"></textarea></label>
+        <button class="primary full" type="submit">Create trip <span>↗</span></button>
+      </form>
+      <p class="tiny-note">Your trips are saved locally on this server.</p>
+    </aside>
+    <section class="content">
+      <div class="section-head trips-heading"><div><p class="eyebrow">YOUR TRAVEL PLANS</p><h2>My trips <span id="tripCount" class="count">0</span></h2></div><input id="search" class="search" placeholder="⌕  Find a trip"></div>
+      <div id="tripList" class="trip-list"></div>
+      <div id="emptyState" class="empty"><div class="empty-icon">✈</div><h3>Your next story starts here</h3><p>Create a trip to start tracking shared expenses.</p></div>
+    </section>
+  </section>
+</main>
+<div id="modal" class="modal hidden"><div class="modal-card"><button id="closeModal" class="close">×</button><div id="modalContent"></div></div></div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>
